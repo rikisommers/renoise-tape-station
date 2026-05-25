@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/Users/user/Dev/renoise-tape-station/com.smackos.808sim.vst/build/_deps/juce-subbuild/CMakeFiles/juce-populate"
+		},
+		{
+			"file" : "/Users/user/Dev/renoise-tape-station/com.smackos.808sim.vst/build/_deps/juce-subbuild/CMakeFiles/juce-populate.rule"
+		},
+		{
+			"file" : "/Users/user/Dev/renoise-tape-station/com.smackos.808sim.vst/build/_deps/juce-subbuild/CMakeFiles/juce-populate-complete.rule"
+		},
+		{
+			"file" : "/Users/user/Dev/renoise-tape-station/com.smackos.808sim.vst/build/_deps/juce-subbuild/juce-populate-prefix/src/juce-populate-stamp/juce-populate-build.rule"
+		},
+		{
+			"file" : "/Users/user/Dev/renoise-tape-station/com.smackos.808sim.vst/build/_deps/juce-subbuild/juce-populate-prefix/src/juce-populate-stamp/juce-populate-configure.rule"
+		},
+		{
+			"file" : "/Users/user/Dev/renoise-tape-station/com.smackos.808sim.vst/build/_deps/juce-subbuild/juce-populate-prefix/src/juce-populate-stamp/juce-populate-download.rule"
+		},
+		{
+			"file" : "/Users/user/Dev/renoise-tape-station/com.smackos.808sim.vst/build/_deps/juce-subbuild/juce-populate-prefix/src/juce-populate-stamp/juce-populate-install.rule"
+		},
+		{
+			"file" : "/Users/user/Dev/renoise-tape-station/com.smackos.808sim.vst/build/_deps/juce-subbuild/juce-populate-prefix/src/juce-populate-stamp/juce-populate-mkdir.rule"
+		},
+		{
+			"file" : "/Users/user/Dev/renoise-tape-station/com.smackos.808sim.vst/build/_deps/juce-subbuild/juce-populate-prefix/src/juce-populate-stamp/juce-populate-patch.rule"
+		},
+		{
+			"file" : "/Users/user/Dev/renoise-tape-station/com.smackos.808sim.vst/build/_deps/juce-subbuild/juce-populate-prefix/src/juce-populate-stamp/juce-populate-test.rule"
+		},
+		{
+			"file" : "/Users/user/Dev/renoise-tape-station/com.smackos.808sim.vst/build/_deps/juce-subbuild/juce-populate-prefix/src/juce-populate-stamp/juce-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"juce-populate"
+		],
+		"name" : "juce-populate"
+	}
+}

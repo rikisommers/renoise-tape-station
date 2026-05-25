@@ -1,0 +1,3 @@
+/Users/user/Dev/renoise-tape-station/com.smackos.808sim.vst/build/_deps/juce-subbuild/CMakeFiles/juce-populate.dir
+/Users/user/Dev/renoise-tape-station/com.smackos.808sim.vst/build/_deps/juce-subbuild/CMakeFiles/edit_cache.dir
+/Users/user/Dev/renoise-tape-station/com.smackos.808sim.vst/build/_deps/juce-subbuild/CMakeFiles/rebuild_cache.dir

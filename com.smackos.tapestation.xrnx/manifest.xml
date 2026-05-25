@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RenoiseScriptingTool doc_version="0">
+  <Id>com.smackos.tapestation</Id>
+  <Name>SMACKOS Tape Station</Name>
+  <Version>0.1.0</Version>
+  <Author>SMACKOS / Cursor port</Author>
+  <Description>Inserts a Renoise-native approximation of the SMACKOS Tape Station Ableton rack.</Description>
+  <ApiVersion>6.1</ApiVersion>
+</RenoiseScriptingTool>
